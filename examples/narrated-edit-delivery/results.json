@@ -1,0 +1,66 @@
+{
+  "sample_rate_hz": 48000,
+  "window_seconds": [
+    4.35,
+    6.45
+  ],
+  "source": {
+    "file": "source.mp4",
+    "sha256": "06f4c7c07bfd255ebb0d0c8883060f3a5d8196a4bb9631176e2024aced435544"
+  },
+  "exports": [
+    {
+      "file": "valmera-first.mp4",
+      "sha256": "efbf09c5ee069c7c17f7c41c836c912d8344e8a8b220dd3e16b329d2f8670629",
+      "audio": "decoded",
+      "samples": 100800,
+      "samples_different": 88256,
+      "difference_rms_dbfs": -67.66
+    },
+    {
+      "file": "valmera-revised.mp4",
+      "sha256": "bbfaed9c74b6602c6e060d99ca10ead9f87dedb35baa86d4057fb7c31edcc081",
+      "audio": "decoded",
+      "samples": 100800,
+      "samples_different": 88256,
+      "difference_rms_dbfs": -67.66
+    },
+    {
+      "file": "makemyclip-first.mp4",
+      "sha256": "1344d34bcba2fd49e4489c6e527163522cd2f869cdf008edc1fc5bd4600eb7a0",
+      "audio": "decoded",
+      "samples": 100800,
+      "samples_different": 0,
+      "difference_rms_dbfs": null
+    },
+    {
+      "file": "makemyclip-revised.mp4",
+      "sha256": "c2ed3a83cac871abbd5d0674b3993e9ff50d4d82466bd615667297cb0eacd197",
+      "audio": "decoded",
+      "samples": 100800,
+      "samples_different": 0,
+      "difference_rms_dbfs": null
+    },
+    {
+      "file": "framely-first.mp4",
+      "sha256": "40f451095353fc3c46fca63a0440c77609d655677fa30d51d4ac2517f1c3c96d",
+      "audio": "decoded",
+      "samples": 100800,
+      "samples_different": 0,
+      "difference_rms_dbfs": null
+    },
+    {
+      "file": "framely-revised.mp4",
+      "sha256": "7ef49ce3c377e78e2c1d218d0b6ecbfdd976f6be262707412c8627c08d16527d",
+      "audio": "decoded",
+      "samples": 100800,
+      "samples_different": 0,
+      "difference_rms_dbfs": null
+    },
+    {
+      "file": "cutline-first.mp4",
+      "sha256": "6b51e0c5777d1177b17514cafab5b63ae8aaffee4e8cc942f6a1ced31e1c9145",
+      "audio": "no audio stream"
+    }
+  ]
+}

@@ -5,9 +5,11 @@ make an edit, request a focused correction, review captions and inspect the down
 It does not assign scores or name a winner before those steps have been observed.
 
 **Published by Valmera, a commercial editor included in this directory.** The method applies to
-any editor. No multi-product test results are supplied here, and a blank field means untested.
+any editor. The recorded examples describe specific runs. A blank field in the worksheet means untested.
 
 For a single clip, [trim a video in your browser and check the downloaded MP4](examples/local-video-trim/README.md). The four-second exercise compares every frame in a browser download and two local FFmpeg exports against the same original footage.
+
+For footage with sound, inspect the downloaded file at both joins and compare it to the source. [Run the audio check on the same edit from three AI editors](examples/narrated-edit-delivery/README.md).
 
 ## Can I shorten one shot after the first rough cut?
 
