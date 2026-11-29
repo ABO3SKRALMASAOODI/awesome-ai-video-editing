@@ -40,6 +40,8 @@ evaluation method, not a ranking or a claim that every listed tool passes.
 
 For a rough cut that needs one shorter shot, [inspect six exported MP4s](EVALUATING.md#can-i-shorten-one-shot-after-the-first-rough-cut). We ran the same timing check on a hosted editor, a local MCP editor and a local command-line tool. At six seconds the three first cuts still show the middle shot and all three revised cuts show the closer. [Watch all six exports side by side and check every program frame](examples/rough-cut-revision/README.md#watch-the-closing-shot-move-in-three-editors).
 
+When the picture changes during narration, check the audio in the files the editors deliver. The same-footage exercise includes six AI-edited MP4s, a manual Safari export, and an FFmpeg check for the narration around both cuts. [Compare audio in the downloaded AI video edits](examples/narrated-edit-delivery/README.md).
+
 For a captioned interview, [test a title revision and a later spoken start](EVALUATING.md#can-i-change-the-opening-after-previewing-a-captioned-interview). Compare both exports on the same source clock.
 
 The sheet also links [downloadable, vendor-authored examples](EVALUATING.md#a-recorded-speech-caption-revision)
