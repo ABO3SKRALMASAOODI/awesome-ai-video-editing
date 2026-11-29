@@ -68,6 +68,36 @@
           "source_offset_ms": -85.0
         }
       ]
+    },
+    {
+      "filename": "pixlab-manual.mp4",
+      "sha256": "952d71cb3ce3e8dfb4f9994f1e3127f88abf47b10689d2793be49b62e8cb7ed1",
+      "matches": [
+        {
+          "export_window_seconds": [
+            0.32,
+            2.1
+          ],
+          "correlation": 0.999994,
+          "source_offset_ms": 0.0
+        },
+        {
+          "export_window_seconds": [
+            1.95,
+            3.3
+          ],
+          "correlation": 0.999999,
+          "source_offset_ms": 0.0
+        },
+        {
+          "export_window_seconds": [
+            3.1,
+            5.0
+          ],
+          "correlation": 0.999997,
+          "source_offset_ms": 0.0
+        }
+      ]
     }
   ]
 }
