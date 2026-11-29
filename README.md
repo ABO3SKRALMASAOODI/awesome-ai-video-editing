@@ -42,6 +42,8 @@ For a rough cut that needs one shorter shot, [inspect six exported MP4s](EVALUAT
 
 When the picture changes during narration, check the audio in the files the editors deliver. The same-footage exercise includes six AI-edited MP4s, a manual Safari export, and an FFmpeg check for the narration around both cuts. [Compare audio in the downloaded AI video edits](examples/narrated-edit-delivery/README.md).
 
+Use one narrated clip to [compare a manual browser trim with a prompt-based AI edit](examples/edit-video-with-ai/README.md). The exercise includes the source, both MP4 exports and a runnable check that locates the original speech in each file.
+
 For a captioned interview, [test a title revision and a later spoken start](EVALUATING.md#can-i-change-the-opening-after-previewing-a-captioned-interview). Compare both exports on the same source clock.
 
 The sheet also links [downloadable, vendor-authored examples](EVALUATING.md#a-recorded-speech-caption-revision)
