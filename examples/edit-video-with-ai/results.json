@@ -1,0 +1,73 @@
+{
+  "ffmpeg_version": "7.1",
+  "decoded_sample_rate_hz": 48000,
+  "compared_sample_rate_hz": 12000,
+  "requested_source_start_seconds": 1.5,
+  "search_radius_ms": 200,
+  "source": {
+    "filename": "source.mp4",
+    "sha256": "06f4c7c07bfd255ebb0d0c8883060f3a5d8196a4bb9631176e2024aced435544"
+  },
+  "exports": [
+    {
+      "filename": "valmera-captioned-final.mp4",
+      "sha256": "6c30ddc283309258e6b4dbf3d5ddf0307eb92d4d900f3f65da4e6048d440c22f",
+      "matches": [
+        {
+          "export_window_seconds": [
+            0.32,
+            2.1
+          ],
+          "correlation": 0.999923,
+          "source_offset_ms": 0.0
+        },
+        {
+          "export_window_seconds": [
+            1.95,
+            3.3
+          ],
+          "correlation": 0.999969,
+          "source_offset_ms": 0.0
+        },
+        {
+          "export_window_seconds": [
+            3.1,
+            5.0
+          ],
+          "correlation": 0.999949,
+          "source_offset_ms": 0.0
+        }
+      ]
+    },
+    {
+      "filename": "actlike-manual-trim.mp4",
+      "sha256": "9ffd82e55c1e466e406204554d617269d85f88d4574797b8aaf1d17fc73e3fcd",
+      "matches": [
+        {
+          "export_window_seconds": [
+            0.32,
+            2.1
+          ],
+          "correlation": 0.924539,
+          "source_offset_ms": -85.08
+        },
+        {
+          "export_window_seconds": [
+            1.95,
+            3.3
+          ],
+          "correlation": 0.984682,
+          "source_offset_ms": -85.0
+        },
+        {
+          "export_window_seconds": [
+            3.1,
+            5.0
+          ],
+          "correlation": 0.960007,
+          "source_offset_ms": -85.0
+        }
+      ]
+    }
+  ]
+}
