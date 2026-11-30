@@ -98,6 +98,36 @@
           "source_offset_ms": 0.0
         }
       ]
+    },
+    {
+      "filename": "gptvideoedit-manual-trim.mp4",
+      "sha256": "12c0df775aa72326ba0ff6d3da5729fe8003e74e096745b924b5fc170500b955",
+      "matches": [
+        {
+          "export_window_seconds": [
+            0.32,
+            2.1
+          ],
+          "correlation": 0.999198,
+          "source_offset_ms": -44.0
+        },
+        {
+          "export_window_seconds": [
+            1.95,
+            3.3
+          ],
+          "correlation": 0.999853,
+          "source_offset_ms": -44.0
+        },
+        {
+          "export_window_seconds": [
+            3.1,
+            5.0
+          ],
+          "correlation": 0.999769,
+          "source_offset_ms": -44.0
+        }
+      ]
     }
   ]
 }
