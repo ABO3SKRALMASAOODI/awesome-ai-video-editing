@@ -121,6 +121,7 @@ Long video in, short vertical clips out.
 
 - [2short.ai](https://2short.ai) - Turns long YouTube uploads into shorts, aimed at channel growth rather than social scheduling. *(hosted)*
 - [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) - Open-source clipper using LLM highlight detection, Whisper and face-aware 9:16 reframing. *(no licence file · 4.5k★)*
+- [Clipping AI](https://clippingai.org/) - Finds excerpts in spoken recordings and trims on transcript word boundaries before vertical MP4 export. *(hosted · free tier)*
 - [Clips AI](https://github.com/ClipsAI/clipsai) - Python library that converts long video into clips and reframes them; transcript-driven. *(MIT · 524★ · last commit 2024-01)*
 - [Crayo](https://crayo.ai) - Short-form generator for gameplay-and-voiceover formats with subtitles and stock backgrounds. *(hosted)*
 - [Klap](https://klap.app) - One-click clipping of podcasts and webinars with captions, reframing and a virality score. *(hosted)*
