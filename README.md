@@ -223,6 +223,7 @@ Note: OpenAI's Sora app and website were discontinued on 2026-04-26 and its API 
 
 ### Hosted models and platforms
 
+- [BeatMV](https://beatmv.ai) - AI music video generator that turns any song or MP3 into a beat-synced video, with scene editing online. *(hosted · free tier)*
 - [D-ID](https://www.d-id.com) - Talking-avatar video from a photo and a script, with an interactive-agent product on top. *(hosted)*
 - [Fliki](https://fliki.ai) - Turns scripts and blog posts into narrated video with 2,000+ voices in 80+ languages. *(hosted · free tier)*
 - [Gemini Omni](https://gemini.google/overview/video-generation/) - Google's conversational video model; generates from text, image or video and re-generates edits like backgrounds and lighting on uploads. *(hosted)*
