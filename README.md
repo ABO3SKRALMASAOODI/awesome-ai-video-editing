@@ -233,6 +233,7 @@ Note: OpenAI's Sora app and website were discontinued on 2026-04-26 and its API 
 - [Higgsfield](https://higgsfield.ai) - Camera-motion-led generation suite with an agent for repeat creative workflows. *(hosted)*
 - [Kling](https://kling.ai) - Kuaishou's video model, strong on longer shots and physical motion. *(hosted · free tier)*
 - [Krea](https://www.krea.ai) - Real-time creative suite for image, video and 3D with enhancement and editing passes. *(hosted · free tier)*
+- [Kunavo](https://kunavo.com/docs/video) - Generate a clip from text or a supported reference image and poll for the result by job ID. *(hosted API · paid)*
 - [LTX Studio](https://ltx.io/studio) - Storyboard-to-video production environment with shot-level control, built on LTX models. *(hosted)*
 - [Luma Dream Machine](https://lumalabs.ai/app) - Text and image to video with keyframe interpolation between stills. *(hosted · free tier)*
 - [Midjourney](https://www.midjourney.com) - Image model with video generation; the reference for stylised look development. *(hosted)*
