@@ -173,6 +173,7 @@ quality. Use the [comparison sheet](EVALUATING.md) to record your own edit, revi
 - [MCP Server Whisper](https://github.com/arcaputo3/mcp-server-whisper) - Exposes audio transcription to an assistant, with batch processing of local files. *(MIT · 56★)*
 - [Remotion MCP App](https://github.com/mcp-use/remotion-mcp-app) - The model writes React/Remotion compositions, the server compiles them and a live player renders the result. *(41★)*
 - [Shotstack MCP](https://shotstack.io/docs/guide/agents/mcp-server/) - Provides a hosted connection for Studio previews, timeline renders, render status, share links and reusable templates. *(hosted service)*
+- [TalkPix MCP](https://www.talkpix.ai/claude) - Turns a portrait into a talking video or a product photo into a presenter-led ad from Claude or ChatGPT. *(hosted service · paid credits)*
 - [Valmera MCP](https://github.com/ABO3SKRALMASAOODI/valmera-mcp) - Connects assistants to hosted editing tools for uploaded footage, previews and final exports over authenticated MCP. *(MIT docs · hosted service)*
 - [Video Editor MCP](https://github.com/Kush36Agrawal/Video_Editor_MCP) - Compact FFmpeg server covering trim, concat, overlay and format conversion. *(no licence file · 50★)*
 - [Video Jungle MCP](https://github.com/burningion/video-editing-mcp) - Client for [Video Jungle](https://www.video-jungle.com): upload, search and edit video from an assistant. *(no licence file · 284★ · last commit 2025-10)*
