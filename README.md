@@ -235,6 +235,7 @@ Note: OpenAI's Sora app and website were discontinued on 2026-04-26 and its API 
 - [Krea](https://www.krea.ai) - Real-time creative suite for image, video and 3D with enhancement and editing passes. *(hosted · free tier)*
 - [LTX Studio](https://ltx.io/studio) - Storyboard-to-video production environment with shot-level control, built on LTX models. *(hosted)*
 - [Luma Dream Machine](https://lumalabs.ai/app) - Text and image to video with keyframe interpolation between stills. *(hosted · free tier)*
+- [Magic Hour](https://magichour.ai/products/image-to-video) - Animates a still image into a short video. Free clips are 3 seconds at 480p with a watermark and no sign-up. *(hosted · free tier)*
 - [Midjourney](https://www.midjourney.com) - Image model with video generation; the reference for stylised look development. *(hosted)*
 - [Pictory](https://pictory.ai) - Script and article to video using stock footage and synthetic narration. *(hosted)*
 - [Pika](https://pika.art) - Short generative clips with an effects-led, consumer-facing interface. *(hosted · free tier)*
