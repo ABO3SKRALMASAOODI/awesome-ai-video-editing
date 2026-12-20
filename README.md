@@ -120,6 +120,7 @@ conventional NLE.
 Long video in, short vertical clips out.
 
 - [2short.ai](https://2short.ai) - Turns long YouTube uploads into shorts, aimed at channel growth rather than social scheduling. *(hosted)*
+- [aiclip](https://clippingaifree.com/) - Browser-local long-video clipper that detects audio peaks, reframes 16:9 to 9:16 with safe-zone overlays, and exports watermark-free clips or desktop FFmpeg commands (no cloud transcription). *(browser-local · free)*
 - [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) - Open-source clipper using LLM highlight detection, Whisper and face-aware 9:16 reframing. *(no licence file · 4.5k★)*
 - [Clips AI](https://github.com/ClipsAI/clipsai) - Python library that converts long video into clips and reframes them; transcript-driven. *(MIT · 524★ · last commit 2024-01)*
 - [Crayo](https://crayo.ai) - Short-form generator for gameplay-and-voiceover formats with subtitles and stock backgrounds. *(hosted)*
