@@ -275,6 +275,7 @@ Word-level timing is what makes transcript-driven and agentic editing possible a
 - [ElevenLabs](https://elevenlabs.io) - Voice synthesis, cloning and dubbing used for voiceover and localisation. *(hosted · free tier)*
 - [Montreal Forced Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) - Kaldi-based forced alignment; the standard when phoneme-level timing matters. *(MIT · 1.9k★)*
 - [NVIDIA NeMo](https://github.com/NVIDIA-NeMo/Speech) - Production speech toolkit with Parakeet and Canary ASR models and diarization. *(Apache-2.0 · 17.9k★)*
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Silero VAD](https://github.com/snakers4/silero-vad) - Fast, tiny voice-activity detector — the practical way to find silences to cut. *(MIT · 9.9k★)*
 - [SpeechBrain](https://github.com/speechbrain/speechbrain) - PyTorch toolkit spanning ASR, separation, enhancement and speaker tasks. *(Apache-2.0 · 11.7k★)*
 - [Vosk](https://github.com/alphacep/vosk-api) - Offline speech recognition for 20+ languages on desktop, mobile and Raspberry Pi. *(Apache-2.0 · 15.0k★)*
