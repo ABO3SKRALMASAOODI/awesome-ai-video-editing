@@ -210,6 +210,7 @@ Note: Remotion's own hosted MCP is deprecated; its docs now point to Remotion Ag
 - [auto-editor](https://github.com/WyattBlue/auto-editor) - Cuts silence and dead air from the command line, exporting to Premiere, Resolve and Final Cut. *(Unlicense · 4.7k★)*
 - [autocut](https://github.com/mli/autocut) - Edit video by editing its transcript in a text editor; delete a line, lose the take. *(Apache-2.0 · 7.8k★ · last commit 2024-10)*
 - [editly](https://github.com/mifi/editly) - Declarative CLI and Node API that renders an edit from a JSON spec. *(MIT · 5.5k★ · last commit 2025-02)*
+- [elite-editor](https://github.com/nachoweb3/elite-editor) - Local-first video editor with text-based editing, AI assistant, Whisper transcription and FFmpeg export. *(MIT · local-first)*
 
 ## Generative video
 
