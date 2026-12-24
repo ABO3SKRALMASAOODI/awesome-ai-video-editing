@@ -124,6 +124,7 @@ Long video in, short vertical clips out.
 - [Clips AI](https://github.com/ClipsAI/clipsai) - Python library that converts long video into clips and reframes them; transcript-driven. *(MIT · 524★ · last commit 2024-01)*
 - [Crayo](https://crayo.ai) - Short-form generator for gameplay-and-voiceover formats with subtitles and stock backgrounds. *(hosted)*
 - [Klap](https://klap.app) - One-click clipping of podcasts and webinars with captions, reframing and a virality score. *(hosted)*
+- [Marly Studio](https://marly.studio/) - Finds highlights in Twitch and Kick replays and exports captioned vertical clips. *(hosted · free tier)*
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - Generates full short videos from a topic or keyword through an automated LLM plus stock pipeline. *(MIT · 102k★)*
 - [OpusClip](https://www.opus.pro) - The most widely cited clipper; scores moments, reframes to vertical and adds animated captions. *(hosted · free tier)*
 - [Podsqueeze](https://podsqueeze.com) - Podcast-focused: transcripts, summaries, show notes and audiogram clips from one upload. *(hosted · free tier)*
