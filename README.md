@@ -110,6 +110,7 @@ conventional NLE.
 - [Recut](https://getrecut.com) - Desktop app that strips silence from long recordings and exports to Premiere, Resolve or Final Cut. *(paid)*
 - [Riverside](https://riverside.com) - Records local-quality remote podcasts and video, then edits by transcript and cuts clips. *(hosted · free tier)*
 - [Runway](https://runway.com) - Generation plus a working toolbox: inpainting, rotoscoping, motion tracking and green-screen removal. *(hosted · free tier)*
+- [ScriptCut](https://scriptcut.io/) - Finds interview quotes with AI on paid plans and lets producers arrange selects into a paper edit. *(hosted · free tier)*
 - [TimeBolt](https://www.timebolt.io) - Jump-cuts silence, filler words and bad takes out of talking videos and podcasts. *(paid)*
 - [Topaz Video](https://www.topazlabs.com/topaz-video) - Model-based upscaling, denoise, deinterlacing and frame interpolation for archival and low-light footage. *(paid)*
 - [VEED](https://www.veed.io) - Browser editor combining subtitles, dubbing, avatars and a template library in one workflow. *(hosted · free tier)*
