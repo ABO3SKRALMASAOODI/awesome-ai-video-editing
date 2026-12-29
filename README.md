@@ -171,6 +171,7 @@ quality. Use the [comparison sheet](EVALUATING.md) to record your own edit, revi
 - [MakeMyClip Editor](https://github.com/MakeMyClip/editor) - Lets an agent trim clips in a local timeline, move the following shot and export the revised MP4 through FFmpeg. *(MIT · 11★, checked 2026-11-16)*
 - [Manim MCP Server](https://github.com/abhiemj/manim-mcp-server) - Renders Manim animations from an assistant, for explainer and motion-graphics inserts. *(MIT · 626★)*
 - [MCP Server Whisper](https://github.com/arcaputo3/mcp-server-whisper) - Exposes audio transcription to an assistant, with batch processing of local files. *(MIT · 56★)*
+- [NENE Video MCP](https://nene.video/can-claude-make-videos) - Zero-auth hosted remote MCP server for 60fps motion graphics storyboards and preview visuals in Claude, ChatGPT, and Cursor. *(hosted)*
 - [Remotion MCP App](https://github.com/mcp-use/remotion-mcp-app) - The model writes React/Remotion compositions, the server compiles them and a live player renders the result. *(41★)*
 - [Shotstack MCP](https://shotstack.io/docs/guide/agents/mcp-server/) - Provides a hosted connection for Studio previews, timeline renders, render status, share links and reusable templates. *(hosted service)*
 - [Valmera MCP](https://github.com/ABO3SKRALMASAOODI/valmera-mcp) - Connects assistants to hosted editing tools for uploaded footage, previews and final exports over authenticated MCP. *(MIT docs · hosted service)*
