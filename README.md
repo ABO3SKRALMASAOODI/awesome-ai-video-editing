@@ -149,6 +149,7 @@ Burn-in, translation, and the editors that handle subtitle files properly.
 - [Subs AI](https://github.com/absadiki/subsai) - Web UI, CLI and Python package for generating subtitles with Whisper and its variants. *(GPL-3.0 · 1.7k★)*
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) - The most complete open-source subtitle editor: sync, OCR, waveform, 300+ formats. *(MIT · 13.7k★)*
 - [Vibe](https://github.com/thewh1teagle/vibe) - Cross-platform desktop transcription app that runs entirely on your machine. *(MIT · 7.0k★)*
+- [VidTidy](https://vidtidy.cn) - Cleans your own footage: removes burned-in subtitles, watermarks and logos, restores quality, and checks AI media traces. *(hosted · free tier)*
 - [Zeemo](https://zeemo.ai) - Auto-captioning with styled templates aimed at social video. *(hosted · free tier)*
 
 ## Video MCP servers
